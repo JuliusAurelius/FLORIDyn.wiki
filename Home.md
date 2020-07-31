@@ -7,5 +7,5 @@ Disclaimer:
 Since the code is still work-in-progress the information here might be deprecated / incomplete.
 
 If there are questions, please contact Marcus Becker:
-marcus.becker@stud.tu-darmstadt.de
-M.Becker-2@tudelft.nl
+* marcus.becker@stud.tu-darmstadt.de
+* M.Becker-2@tudelft.nl
